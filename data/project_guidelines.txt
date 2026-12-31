@@ -1,0 +1,18 @@
+ABC TECHNOLOGIES PROJECT DEVELOPMENT GUIDELINES
+
+Development Technologies:
+Java
+Spring Boot
+Microservices
+React
+MySQL
+MongoDB
+Python
+
+Development Practices:
+Follow coding standards.
+Use Git for version control.
+Write unit tests.
+Perform code reviews.
+Maintain technical documentation.
+Applications must follow approved deployment procedures.

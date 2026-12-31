@@ -1,0 +1,7 @@
+ABC TECHNOLOGIES IT SECURITY POLICY
+
+Employees must maintain strong passwords.
+Company data must not be shared with unauthorized persons.
+Employees must avoid suspicious email attachments.
+Employees must use authorized accounts.
+Employees must protect company source code, documents and customer information.
